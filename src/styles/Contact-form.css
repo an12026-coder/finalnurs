@@ -1,0 +1,30 @@
+.contact-form {
+    margin-bottom: 20px;
+  }
+  
+  .contact-form__row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .contact-form__input {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .contact-form__button {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .contact-form__button:hover {
+    opacity: 0.85;
+  }
+  

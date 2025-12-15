@@ -1,0 +1,21 @@
+.contact-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-radius: 8px;
+    background: #f5f5f5;
+    margin-bottom: 10px;
+    }
+    
+    
+.contact-item__delete {
+    background: #ff4d4f;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+
+.contact-item__delete:hover {
+    opacity: 0.8;
+}
